@@ -1,0 +1,24 @@
+<style>
+
+
+/* Create three equal columns that floats next to each other */
+.columnshop {
+  float: left;
+  width: 25%;
+  display: none; /* Hide all elements by default */
+}
+
+
+/* Content */
+.contentshop {
+  background-color: #7E96A0;
+  padding: 10px;
+}
+
+/* The "show" class is added to the filtered elements */
+.showshop {
+  display: block;
+}
+
+
+</style>

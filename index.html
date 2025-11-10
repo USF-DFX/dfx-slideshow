@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<title>Slideshow</title>
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="manifest" href="site.webmanifest" />
+		<link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico" />
+		<!--Google Fonts-->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+			rel="stylesheet"
+		/>
+		<!-- CSS here -->
+		<link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
+		<link rel="stylesheet" href="assets/css/slicknav.css" />
+		<link rel="stylesheet" href="assets/css/flaticon.css" />
+		<link rel="stylesheet" href="assets/css/progressbar_barfiller.css" />
+		<link rel="stylesheet" href="assets/css/gijgo.css" />
+		<link rel="stylesheet" href="assets/css/animate.min.css" />
+		<link rel="stylesheet" href="assets/css/magnific-popup.css" />
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+		<link rel="stylesheet" href="assets/css/themify-icons.css" />
+		<link rel="stylesheet" href="assets/css/slick.css" />
+		<link rel="stylesheet" href="assets/css/nice-select.css" />
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/slideshow-alt.css" />
+		<!--Weather Icons-->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css"
+			integrity="sha512-r/Gan7PMSRovDus++vDS2Ayutc/cSdl268u047n4z+k7GYuR7Hiw71FsT3QQxdKJBVHYttOJ6IGLnlM9IoMToQ=="
+			crossorigin="anonymous"
+			referrerpolicy="no-referrer"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.css"
+			integrity="sha512-WrHplq3TYPEkwmx3iOWybuK9tQ4oq6Qxff1aM48V2RI4CHPU3zBXebikfBsSf+/pMwc6vNUaMQLtwG7KUoP+kA=="
+			crossorigin="anonymous"
+			referrerpolicy="no-referrer"
+		/>
+
+		<script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+		<!-- Jquery, Popper, Bootstrap -->
+		<script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+		<script src="./assets/js/popper.min.js"></script>
+		<!-- Jquery Mobile Menu -->
+		<script src="./assets/js/jquery.slicknav.min.js"></script>
+
+		<!-- Jquery Slick , Owl-Carousel Plugins -->
+		<script src="./assets/js/owl.carousel.min.js"></script>
+		<script src="./assets/js/slick.min.js"></script>
+		<!-- One Page, Animated-HeadLin -->
+		<script src="./assets/js/wow.min.js"></script>
+		<script src="./assets/js/jquery.magnific-popup.js"></script>
+
+		<!-- Date Picker -->
+		<script src="./assets/js/gijgo.min.js"></script>
+		<!-- Nice-select, sticky -->
+		<script src="./assets/js/jquery.nice-select.min.js"></script>
+		<script src="./assets/js/jquery.sticky.js"></script>
+		<!-- Progress -->
+		<script src="./assets/js/jquery.barfiller.js"></script>
+
+		<!-- counter , waypoint,Hover Direction -->
+		<script src="./assets/js/jquery.counterup.min.js"></script>
+		<script src="./assets/js/waypoints.min.js"></script>
+		<script src="./assets/js/jquery.countdown.min.js"></script>
+		<script src="./assets/js/hover-direction-snake.min.js"></script>
+
+		<!-- contact js -->
+		<script src="./assets/js/contact.js"></script>
+		<script src="./assets/js/jquery.form.js"></script>
+		<script src="./assets/js/jquery.validate.min.js"></script>
+		<script src="./assets/js/mail-script.js"></script>
+		<script src="./assets/js/jquery.ajaxchimp.min.js"></script>
+		<!-- Jquery Plugins, main Jquery -->
+		<script src="./assets/js/plugins.js"></script>
+		<script src="./scripts/main.js" type="module"></script>
+	</head>
+
+	<body style="overflow-x: hidden">
+		<main class="container">
+			<div
+				class="main-container"
+				style="
+					display: grid;
+					width: 100%;
+					height: 100%;
+					grid-template-columns: 1fr;
+					gap: 3vh;
+					justify-items: center; /* center the slideshow horizontally */
+					align-items: center; /* center vertically if needed */
+				"
+			>
+				<div
+					class="main-slideshow owl-carousel"
+					id="main-slideshow-container"
+					style="
+						border-radius: 35px;
+						background-color: #d1c48d;
+						aspect-ratio: 16/9;
+						width: 95%;
+						max-width: 1600px;
+						min-height: 60vh;
+						overflow: hidden;
+					"
+				></div>
+			</div>
+			</div>
+			
+		</main>
+		<script
+			src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDLiKKt9AO3kf-i9hXAJDLwqMDiXZG5Mfw&callback=initMap&v=weekly"
+			defer
+			loading="async"
+		></script>
+	</body>
+</html>

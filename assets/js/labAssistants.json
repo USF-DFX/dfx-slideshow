@@ -1,0 +1,60 @@
+{
+  "labAssistants": [
+    {
+      "name": "Taylor McHugh",
+      "image": "img/assistants/TaylorM.jpg",
+      "major": "Civil Engineering",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Billal Omar",
+      "image": "img/assistants/Big.jpg",
+      "major": "Mechanical Engineering",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Emma Drew",
+      "image": "img/assistants/EmmaD.jpeg",
+      "major": "Mechanical Engineering",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Makenna Brown",
+      "image": "img/assistants/MakennaB.jpeg",
+      "major": "Mechanical Engineering",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Drew Kralovanec",
+      "image": "img/assistants/DK.jpg",
+      "major": "Mechanical Engineering",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Khang Le",
+      "image": "img/KhangLe.jfif",
+      "major": "Computer Science",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Ahmed Lamidi",
+      "image": "img/AhmedL.jfif",
+      "major": "Computer Science",
+      "position": "Lab Assistant",
+      "hasLink": false
+    },
+    {
+      "name": "Kevin Urbany",
+      "image": "img/assistants/KevinU.jpg",
+      "major": "Mechanical Engineering",
+      "position": "Lab Assistant",
+      "hasLink": false
+    }
+  ]
+}
